@@ -7,7 +7,7 @@ The current version focuses on displaying a structured financial profile while a
 
 The income and expenses are fictional figures for demonstration purposes.
 
-Open terminal in the Smart Expense Tracker folder and run the following command.
+Open a terminal in the Smart Expense Tracker folder and run the following command.
 ```bash
 python main.py
 ```
