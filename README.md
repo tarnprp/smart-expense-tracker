@@ -5,6 +5,8 @@ smart Expense Tracker is a Python-based personal finance application developed i
 
 The current version focuses on displaying a structured financial profile while applying fundamental Python programming concepts, software design principles, and manual testing practices.
 
+The income and expenses are fictional figures for demonstration purposes.
+
 ## Features
 
 - Display user profile and account status.
