@@ -8,9 +8,13 @@ The current version focuses on displaying a structured financial profile while a
 The income and expenses are fictional figures for demonstration purposes.
 
 Open a terminal in the Smart Expense Tracker folder and run the following command.
+
+Check that Python 3 is available before running the program.
+
 ```bash
-python main.py
+python --version
 ```
+
 The terminal displays a sample user profile and monthly financial information.
 
 ## Features
