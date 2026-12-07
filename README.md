@@ -12,7 +12,7 @@ The income and expenses are fictional figures for demonstration purposes.
 - Display user profile and account status.
 - Display monthly income, budget, expenses, and savings goals.
 - Support currency-aware financial output.
-- Format monetary values with thousands aeparators and two decimal places.
+- Format monetary values with thousands separators and two decimal places.
 - Inspect and display Python data types.
 
 ## Technologies
